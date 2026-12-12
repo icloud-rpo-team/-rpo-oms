@@ -30,17 +30,18 @@
             }
           }
         },
-        "serve": {
-          "builder": "@angular-devkit/build-angular:dev-server",
-          "configurations": {
-            "production": {
-              "buildTarget": "oms-app:build:production"
-            },
-            "development": {
-              "buildTarget": "oms-app:build"
-            }
-          }
-        }
+       "serve": {
+  "builder": "@angular-devkit/build-angular:dev-server",
+  "configurations": {
+    "production": {
+      "buildTarget": "oms-app:build:production"
+    },
+    "development": {
+      "buildTarget": "oms-app:build"
+    }
+  },
+  "defaultConfiguration": "development"
+}
       }
     }
   }
