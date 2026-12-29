@@ -37,7 +37,7 @@ import { HeaderComponent, SidebarComponent } from 'shared-ui';
 
         <section class="hero">
           <p class="eyebrow">ANGULAR 18 • INDEPENDENT APPLICATION</p>
-          <h1>OMS Dashboard</h1>
+          <h1>Naveen OMS Dashboard</h1>
           <p>This application is independently runnable and can be built/deployed separately.</p>
         </section>
 
